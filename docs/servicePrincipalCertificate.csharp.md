@@ -4,7 +4,9 @@
 
 ### ServicePrincipalCertificate <a name="ServicePrincipalCertificate" id="@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate azuread_service_principal_certificate}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate | azuread_service_principal_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificate.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the ServicePrincipalCertificat
 
 The id of the existing ServicePrincipalCertificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1052,7 +1054,7 @@ new ServicePrincipalCertificateConfig {
 | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.encoding">Encoding</a></code> | <code>string</code> | Specifies the encoding used for the supplied certificate data. |
 | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.endDate">EndDate</a></code> | <code>string</code> | The end date until which the certificate is valid, formatted as an RFC3339 date string (e.g. `2018-01-01T01:02:03Z`). |
 | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.endDateRelative">EndDateRelative</a></code> | <code>string</code> | A relative duration for which the certificate is valid until, for example `240h` (10 days) or `2400h30m`. |
-| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#id ServicePrincipalCertificate#id}. |
+| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#id \| ServicePrincipalCertificate#id}. |
 | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.keyId">KeyId</a></code> | <code>string</code> | A UUID used to uniquely identify this certificate. If not specified a UUID will be automatically generated. |
 | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.startDate">StartDate</a></code> | <code>string</code> | The start date from which the certificate is valid, formatted as an RFC3339 date string (e.g. `2018-01-01T01:02:03Z`). If this isn't specified, the current date is used. |
 | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts">ServicePrincipalCertificateTimeouts</a></code> | timeouts block. |
@@ -1140,7 +1142,7 @@ public string ServicePrincipalId { get; set; }
 
 The object ID of the service principal for which this certificate should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#service_principal_id ServicePrincipalCertificate#service_principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#service_principal_id | ServicePrincipalCertificate#service_principal_id}
 
 ---
 
@@ -1154,7 +1156,7 @@ public string Value { get; set; }
 
 The certificate data, which can be PEM encoded, base64 encoded DER or hexadecimal encoded DER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#value ServicePrincipalCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#value | ServicePrincipalCertificate#value}
 
 ---
 
@@ -1168,7 +1170,7 @@ public string Encoding { get; set; }
 
 Specifies the encoding used for the supplied certificate data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#encoding ServicePrincipalCertificate#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#encoding | ServicePrincipalCertificate#encoding}
 
 ---
 
@@ -1182,7 +1184,7 @@ public string EndDate { get; set; }
 
 The end date until which the certificate is valid, formatted as an RFC3339 date string (e.g. `2018-01-01T01:02:03Z`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#end_date ServicePrincipalCertificate#end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#end_date | ServicePrincipalCertificate#end_date}
 
 ---
 
@@ -1198,7 +1200,7 @@ A relative duration for which the certificate is valid until, for example `240h`
 
 Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h"
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#end_date_relative ServicePrincipalCertificate#end_date_relative}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#end_date_relative | ServicePrincipalCertificate#end_date_relative}
 
 ---
 
@@ -1210,7 +1212,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#id ServicePrincipalCertificate#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#id | ServicePrincipalCertificate#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1227,7 +1229,7 @@ public string KeyId { get; set; }
 
 A UUID used to uniquely identify this certificate. If not specified a UUID will be automatically generated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#key_id ServicePrincipalCertificate#key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#key_id | ServicePrincipalCertificate#key_id}
 
 ---
 
@@ -1241,7 +1243,7 @@ public string StartDate { get; set; }
 
 The start date from which the certificate is valid, formatted as an RFC3339 date string (e.g. `2018-01-01T01:02:03Z`). If this isn't specified, the current date is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#start_date ServicePrincipalCertificate#start_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#start_date | ServicePrincipalCertificate#start_date}
 
 ---
 
@@ -1255,7 +1257,7 @@ public ServicePrincipalCertificateTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#timeouts ServicePrincipalCertificate#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#timeouts | ServicePrincipalCertificate#timeouts}
 
 ---
 
@@ -1269,7 +1271,7 @@ public string Type { get; set; }
 
 The type of key/certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#type ServicePrincipalCertificate#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#type | ServicePrincipalCertificate#type}
 
 ---
 
@@ -1291,9 +1293,9 @@ new ServicePrincipalCertificateTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#create ServicePrincipalCertificate#create}. |
-| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#delete ServicePrincipalCertificate#delete}. |
-| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#read ServicePrincipalCertificate#read}. |
+| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#create \| ServicePrincipalCertificate#create}. |
+| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#delete \| ServicePrincipalCertificate#delete}. |
+| <code><a href="#@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#read \| ServicePrincipalCertificate#read}. |
 
 ---
 
@@ -1305,7 +1307,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#create ServicePrincipalCertificate#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#create | ServicePrincipalCertificate#create}.
 
 ---
 
@@ -1317,7 +1319,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#delete ServicePrincipalCertificate#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#delete | ServicePrincipalCertificate#delete}.
 
 ---
 
@@ -1329,13 +1331,15 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#read ServicePrincipalCertificate#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/service_principal_certificate#read | ServicePrincipalCertificate#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServicePrincipalCertificateTimeoutsOutputReference <a name="ServicePrincipalCertificateTimeoutsOutputReference" id="@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.servicePrincipalCertificate.ServicePrincipalCertificateTimeoutsOutputReference.Initializer"></a>
 

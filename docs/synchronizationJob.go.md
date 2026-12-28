@@ -4,7 +4,9 @@
 
 ### SynchronizationJob <a name="SynchronizationJob" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job azuread_synchronization_job}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job | azuread_synchronization_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJob.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SynchronizationJob to impo
 
 The id of the existing SynchronizationJob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -911,7 +913,7 @@ import "github.com/cdktn-io/cdktn-provider-azuread-go/azuread/v18/synchronizatio
 | <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobConfig.property.servicePrincipalId">ServicePrincipalId</a></code> | <code>*string</code> | The ID of the service principal for which this synchronization job should be created. |
 | <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobConfig.property.templateId">TemplateId</a></code> | <code>*string</code> | Identifier of the synchronization template this job is based on. |
 | <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobConfig.property.enabled">Enabled</a></code> | <code>interface{}</code> | Whether or not the synchronization job is enabled. |
-| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#id SynchronizationJob#id}. |
+| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#id \| SynchronizationJob#id}. |
 | <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts">SynchronizationJobTimeouts</a></code> | timeouts block. |
 
 ---
@@ -996,7 +998,7 @@ ServicePrincipalId *string
 
 The ID of the service principal for which this synchronization job should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#service_principal_id SynchronizationJob#service_principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#service_principal_id | SynchronizationJob#service_principal_id}
 
 ---
 
@@ -1010,7 +1012,7 @@ TemplateId *string
 
 Identifier of the synchronization template this job is based on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#template_id SynchronizationJob#template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#template_id | SynchronizationJob#template_id}
 
 ---
 
@@ -1024,7 +1026,7 @@ Enabled interface{}
 
 Whether or not the synchronization job is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#enabled SynchronizationJob#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#enabled | SynchronizationJob#enabled}
 
 ---
 
@@ -1036,7 +1038,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#id SynchronizationJob#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#id | SynchronizationJob#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1053,7 +1055,7 @@ Timeouts SynchronizationJobTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#timeouts SynchronizationJob#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#timeouts | SynchronizationJob#timeouts}
 
 ---
 
@@ -1089,10 +1091,10 @@ import "github.com/cdktn-io/cdktn-provider-azuread-go/azuread/v18/synchronizatio
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#create SynchronizationJob#create}. |
-| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#delete SynchronizationJob#delete}. |
-| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#read SynchronizationJob#read}. |
-| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#update SynchronizationJob#update}. |
+| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#create \| SynchronizationJob#create}. |
+| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#delete \| SynchronizationJob#delete}. |
+| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#read \| SynchronizationJob#read}. |
+| <code><a href="#@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#update \| SynchronizationJob#update}. |
 
 ---
 
@@ -1104,7 +1106,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#create SynchronizationJob#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#create | SynchronizationJob#create}.
 
 ---
 
@@ -1116,7 +1118,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#delete SynchronizationJob#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#delete | SynchronizationJob#delete}.
 
 ---
 
@@ -1128,7 +1130,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#read SynchronizationJob#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#read | SynchronizationJob#read}.
 
 ---
 
@@ -1140,13 +1142,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#update SynchronizationJob#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/synchronization_job#update | SynchronizationJob#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SynchronizationJobScheduleList <a name="SynchronizationJobScheduleList" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJobScheduleList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJobScheduleList.Initializer"></a>
 
@@ -1296,6 +1300,8 @@ func Fqn() *string
 
 
 ### SynchronizationJobScheduleOutputReference <a name="SynchronizationJobScheduleOutputReference" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJobScheduleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJobScheduleOutputReference.Initializer"></a>
 
@@ -1596,6 +1602,8 @@ func InternalValue() SynchronizationJobSchedule
 
 
 ### SynchronizationJobTimeoutsOutputReference <a name="SynchronizationJobTimeoutsOutputReference" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.synchronizationJob.SynchronizationJobTimeoutsOutputReference.Initializer"></a>
 

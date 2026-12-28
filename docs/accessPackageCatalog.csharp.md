@@ -4,7 +4,9 @@
 
 ### AccessPackageCatalog <a name="AccessPackageCatalog" id="@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalog"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog azuread_access_package_catalog}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog | azuread_access_package_catalog}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalog.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the AccessPackageCatalog to im
 
 The id of the existing AccessPackageCatalog that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -930,7 +932,7 @@ new AccessPackageCatalogConfig {
 | <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.description">Description</a></code> | <code>string</code> | The description of the access package catalog. |
 | <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.displayName">DisplayName</a></code> | <code>string</code> | The display name of the access package catalog. |
 | <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.externallyVisible">ExternallyVisible</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the access packages in this catalog can be requested by users outside the tenant. |
-| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#id AccessPackageCatalog#id}. |
+| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#id \| AccessPackageCatalog#id}. |
 | <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.published">Published</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the access packages in this catalog are available for management. |
 | <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts">AccessPackageCatalogTimeouts</a></code> | timeouts block. |
 
@@ -1016,7 +1018,7 @@ public string Description { get; set; }
 
 The description of the access package catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#description AccessPackageCatalog#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#description | AccessPackageCatalog#description}
 
 ---
 
@@ -1030,7 +1032,7 @@ public string DisplayName { get; set; }
 
 The display name of the access package catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#display_name AccessPackageCatalog#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#display_name | AccessPackageCatalog#display_name}
 
 ---
 
@@ -1044,7 +1046,7 @@ public bool|IResolvable ExternallyVisible { get; set; }
 
 Whether the access packages in this catalog can be requested by users outside the tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#externally_visible AccessPackageCatalog#externally_visible}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#externally_visible | AccessPackageCatalog#externally_visible}
 
 ---
 
@@ -1056,7 +1058,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#id AccessPackageCatalog#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#id | AccessPackageCatalog#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1073,7 +1075,7 @@ public bool|IResolvable Published { get; set; }
 
 Whether the access packages in this catalog are available for management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#published AccessPackageCatalog#published}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#published | AccessPackageCatalog#published}
 
 ---
 
@@ -1087,7 +1089,7 @@ public AccessPackageCatalogTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#timeouts AccessPackageCatalog#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#timeouts | AccessPackageCatalog#timeouts}
 
 ---
 
@@ -1110,10 +1112,10 @@ new AccessPackageCatalogTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#create AccessPackageCatalog#create}. |
-| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#delete AccessPackageCatalog#delete}. |
-| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#read AccessPackageCatalog#read}. |
-| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#update AccessPackageCatalog#update}. |
+| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#create \| AccessPackageCatalog#create}. |
+| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#delete \| AccessPackageCatalog#delete}. |
+| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#read \| AccessPackageCatalog#read}. |
+| <code><a href="#@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#update \| AccessPackageCatalog#update}. |
 
 ---
 
@@ -1125,7 +1127,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#create AccessPackageCatalog#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#create | AccessPackageCatalog#create}.
 
 ---
 
@@ -1137,7 +1139,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#delete AccessPackageCatalog#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#delete | AccessPackageCatalog#delete}.
 
 ---
 
@@ -1149,7 +1151,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#read AccessPackageCatalog#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#read | AccessPackageCatalog#read}.
 
 ---
 
@@ -1161,13 +1163,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#update AccessPackageCatalog#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/access_package_catalog#update | AccessPackageCatalog#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AccessPackageCatalogTimeoutsOutputReference <a name="AccessPackageCatalogTimeoutsOutputReference" id="@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.accessPackageCatalog.AccessPackageCatalogTimeoutsOutputReference.Initializer"></a>
 

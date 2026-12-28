@@ -4,7 +4,9 @@
 
 ### DataAzureadUsers <a name="DataAzureadUsers" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users azuread_users}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users | azuread_users}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsers.Initializer"></a>
 
@@ -498,7 +500,7 @@ The construct id used in the generated config for the DataAzureadUsers to import
 
 The id of the existing DataAzureadUsers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -919,7 +921,7 @@ new DataAzureadUsersConfig {
 | <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.employeeIds">EmployeeIds</a></code> | <code>string[]</code> | The employee identifier assigned to the user by the organisation. |
-| <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#id DataAzureadUsers#id}. |
+| <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#id \| DataAzureadUsers#id}. |
 | <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.ignoreMissing">IgnoreMissing</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Ignore missing users and return users that were found. |
 | <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.mailNicknames">MailNicknames</a></code> | <code>string[]</code> | The email aliases of the users. |
 | <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersConfig.property.mails">Mails</a></code> | <code>string[]</code> | The SMTP address of the users. |
@@ -1010,7 +1012,7 @@ public string[] EmployeeIds { get; set; }
 
 The employee identifier assigned to the user by the organisation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#employee_ids DataAzureadUsers#employee_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#employee_ids | DataAzureadUsers#employee_ids}
 
 ---
 
@@ -1022,7 +1024,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#id DataAzureadUsers#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#id | DataAzureadUsers#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1041,7 +1043,7 @@ Ignore missing users and return users that were found.
 
 The data source will still fail if no users are found
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#ignore_missing DataAzureadUsers#ignore_missing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#ignore_missing | DataAzureadUsers#ignore_missing}
 
 ---
 
@@ -1055,7 +1057,7 @@ public string[] MailNicknames { get; set; }
 
 The email aliases of the users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#mail_nicknames DataAzureadUsers#mail_nicknames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#mail_nicknames | DataAzureadUsers#mail_nicknames}
 
 ---
 
@@ -1069,7 +1071,7 @@ public string[] Mails { get; set; }
 
 The SMTP address of the users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#mails DataAzureadUsers#mails}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#mails | DataAzureadUsers#mails}
 
 ---
 
@@ -1083,7 +1085,7 @@ public string[] ObjectIds { get; set; }
 
 The object IDs of the users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#object_ids DataAzureadUsers#object_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#object_ids | DataAzureadUsers#object_ids}
 
 ---
 
@@ -1099,7 +1101,7 @@ Fetch all users with no filter and return all that were found.
 
 The data source will still fail if no users are found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#return_all DataAzureadUsers#return_all}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#return_all | DataAzureadUsers#return_all}
 
 ---
 
@@ -1113,7 +1115,7 @@ public DataAzureadUsersTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#timeouts DataAzureadUsers#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#timeouts | DataAzureadUsers#timeouts}
 
 ---
 
@@ -1127,7 +1129,7 @@ public string[] UserPrincipalNames { get; set; }
 
 The user principal names (UPNs) of the users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#user_principal_names DataAzureadUsers#user_principal_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#user_principal_names | DataAzureadUsers#user_principal_names}
 
 ---
 
@@ -1147,7 +1149,7 @@ new DataAzureadUsersTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#read DataAzureadUsers#read}. |
+| <code><a href="#@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#read \| DataAzureadUsers#read}. |
 
 ---
 
@@ -1159,7 +1161,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#read DataAzureadUsers#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/data-sources/users#read | DataAzureadUsers#read}.
 
 ---
 
@@ -1179,6 +1181,8 @@ new DataAzureadUsersUsers {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzureadUsersTimeoutsOutputReference <a name="DataAzureadUsersTimeoutsOutputReference" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersTimeoutsOutputReference.Initializer"></a>
 
@@ -1458,6 +1462,8 @@ public IResolvable|DataAzureadUsersTimeouts InternalValue { get; }
 
 ### DataAzureadUsersUsersList <a name="DataAzureadUsersUsersList" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersUsersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersUsersList.Initializer"></a>
 
 ```csharp
@@ -1606,6 +1612,8 @@ public string Fqn { get; }
 
 
 ### DataAzureadUsersUsersOutputReference <a name="DataAzureadUsersUsersOutputReference" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersUsersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.dataAzureadUsers.DataAzureadUsersUsersOutputReference.Initializer"></a>
 
