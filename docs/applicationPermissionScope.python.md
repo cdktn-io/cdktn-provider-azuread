@@ -4,7 +4,9 @@
 
 ### ApplicationPermissionScope <a name="ApplicationPermissionScope" id="@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope azuread_application_permission_scope}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope | azuread_application_permission_scope}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer"></a>
 
@@ -50,7 +52,7 @@ applicationPermissionScope.ApplicationPermissionScope(
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.applicationId">application_id</a></code> | <code>str</code> | The resource ID of the application to which this permission scope should be applied. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.scopeId">scope_id</a></code> | <code>str</code> | The unique identifier of the permission scope. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.value">value</a></code> | <code>str</code> | The value that is used for the `scp` claim in OAuth access tokens. |
-| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id ApplicationPermissionScope#id}. |
+| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id \| ApplicationPermissionScope#id}. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts">ApplicationPermissionScopeTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.type">type</a></code> | <code>str</code> | Whether this delegated permission should be considered safe for non-admin users to consent to on behalf of themselves, or whether an administrator should be required for consent to the permissions. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScope.Initializer.parameter.userConsentDescription">user_consent_description</a></code> | <code>str</code> | Delegated permission description that appears in the end user consent experience, intended to be read by a user consenting on their own behalf. |
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 Delegated permission description that appears in all tenant-wide admin consent experiences, intended to be read by an administrator granting the permission on behalf of all users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_description ApplicationPermissionScope#admin_consent_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_description | ApplicationPermissionScope#admin_consent_description}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Display name for the delegated permission, intended to be read by an administrator granting the permission on behalf of all users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_display_name ApplicationPermissionScope#admin_consent_display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_display_name | ApplicationPermissionScope#admin_consent_display_name}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The resource ID of the application to which this permission scope should be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#application_id ApplicationPermissionScope#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#application_id | ApplicationPermissionScope#application_id}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The unique identifier of the permission scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#scope_id ApplicationPermissionScope#scope_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#scope_id | ApplicationPermissionScope#scope_id}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value that is used for the `scp` claim in OAuth access tokens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#value ApplicationPermissionScope#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#value | ApplicationPermissionScope#value}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id ApplicationPermissionScope#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id | ApplicationPermissionScope#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -185,7 +187,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#timeouts ApplicationPermissionScope#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#timeouts | ApplicationPermissionScope#timeouts}
 
 ---
 
@@ -195,7 +197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether this delegated permission should be considered safe for non-admin users to consent to on behalf of themselves, or whether an administrator should be required for consent to the permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#type ApplicationPermissionScope#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#type | ApplicationPermissionScope#type}
 
 ---
 
@@ -205,7 +207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Delegated permission description that appears in the end user consent experience, intended to be read by a user consenting on their own behalf.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_description ApplicationPermissionScope#user_consent_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_description | ApplicationPermissionScope#user_consent_description}
 
 ---
 
@@ -215,7 +217,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Display name for the delegated permission that appears in the end user consent experience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_display_name ApplicationPermissionScope#user_consent_display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_display_name | ApplicationPermissionScope#user_consent_display_name}
 
 ---
 
@@ -658,7 +660,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#create ApplicationPermissionScope#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#create | ApplicationPermissionScope#create}.
 
 ---
 
@@ -666,7 +668,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#delete ApplicationPermissionScope#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#delete | ApplicationPermissionScope#delete}.
 
 ---
 
@@ -674,7 +676,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#read ApplicationPermissionScope#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#read | ApplicationPermissionScope#read}.
 
 ---
 
@@ -682,7 +684,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#update ApplicationPermissionScope#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#update | ApplicationPermissionScope#update}.
 
 ---
 
@@ -830,7 +832,7 @@ The construct id used in the generated config for the ApplicationPermissionScope
 
 The id of the existing ApplicationPermissionScope that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1289,7 +1291,7 @@ applicationPermissionScope.ApplicationPermissionScopeConfig(
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.applicationId">application_id</a></code> | <code>str</code> | The resource ID of the application to which this permission scope should be applied. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.scopeId">scope_id</a></code> | <code>str</code> | The unique identifier of the permission scope. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.value">value</a></code> | <code>str</code> | The value that is used for the `scp` claim in OAuth access tokens. |
-| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id ApplicationPermissionScope#id}. |
+| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id \| ApplicationPermissionScope#id}. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts">ApplicationPermissionScopeTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.type">type</a></code> | <code>str</code> | Whether this delegated permission should be considered safe for non-admin users to consent to on behalf of themselves, or whether an administrator should be required for consent to the permissions. |
 | <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeConfig.property.userConsentDescription">user_consent_description</a></code> | <code>str</code> | Delegated permission description that appears in the end user consent experience, intended to be read by a user consenting on their own behalf. |
@@ -1377,7 +1379,7 @@ admin_consent_description: str
 
 Delegated permission description that appears in all tenant-wide admin consent experiences, intended to be read by an administrator granting the permission on behalf of all users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_description ApplicationPermissionScope#admin_consent_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_description | ApplicationPermissionScope#admin_consent_description}
 
 ---
 
@@ -1391,7 +1393,7 @@ admin_consent_display_name: str
 
 Display name for the delegated permission, intended to be read by an administrator granting the permission on behalf of all users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_display_name ApplicationPermissionScope#admin_consent_display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#admin_consent_display_name | ApplicationPermissionScope#admin_consent_display_name}
 
 ---
 
@@ -1405,7 +1407,7 @@ application_id: str
 
 The resource ID of the application to which this permission scope should be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#application_id ApplicationPermissionScope#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#application_id | ApplicationPermissionScope#application_id}
 
 ---
 
@@ -1419,7 +1421,7 @@ scope_id: str
 
 The unique identifier of the permission scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#scope_id ApplicationPermissionScope#scope_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#scope_id | ApplicationPermissionScope#scope_id}
 
 ---
 
@@ -1433,7 +1435,7 @@ value: str
 
 The value that is used for the `scp` claim in OAuth access tokens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#value ApplicationPermissionScope#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#value | ApplicationPermissionScope#value}
 
 ---
 
@@ -1445,7 +1447,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id ApplicationPermissionScope#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#id | ApplicationPermissionScope#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1462,7 +1464,7 @@ timeouts: ApplicationPermissionScopeTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#timeouts ApplicationPermissionScope#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#timeouts | ApplicationPermissionScope#timeouts}
 
 ---
 
@@ -1476,7 +1478,7 @@ type: str
 
 Whether this delegated permission should be considered safe for non-admin users to consent to on behalf of themselves, or whether an administrator should be required for consent to the permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#type ApplicationPermissionScope#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#type | ApplicationPermissionScope#type}
 
 ---
 
@@ -1490,7 +1492,7 @@ user_consent_description: str
 
 Delegated permission description that appears in the end user consent experience, intended to be read by a user consenting on their own behalf.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_description ApplicationPermissionScope#user_consent_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_description | ApplicationPermissionScope#user_consent_description}
 
 ---
 
@@ -1504,7 +1506,7 @@ user_consent_display_name: str
 
 Display name for the delegated permission that appears in the end user consent experience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_display_name ApplicationPermissionScope#user_consent_display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#user_consent_display_name | ApplicationPermissionScope#user_consent_display_name}
 
 ---
 
@@ -1527,10 +1529,10 @@ applicationPermissionScope.ApplicationPermissionScopeTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#create ApplicationPermissionScope#create}. |
-| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#delete ApplicationPermissionScope#delete}. |
-| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#read ApplicationPermissionScope#read}. |
-| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#update ApplicationPermissionScope#update}. |
+| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#create \| ApplicationPermissionScope#create}. |
+| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#delete \| ApplicationPermissionScope#delete}. |
+| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#read \| ApplicationPermissionScope#read}. |
+| <code><a href="#@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#update \| ApplicationPermissionScope#update}. |
 
 ---
 
@@ -1542,7 +1544,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#create ApplicationPermissionScope#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#create | ApplicationPermissionScope#create}.
 
 ---
 
@@ -1554,7 +1556,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#delete ApplicationPermissionScope#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#delete | ApplicationPermissionScope#delete}.
 
 ---
 
@@ -1566,7 +1568,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#read ApplicationPermissionScope#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#read | ApplicationPermissionScope#read}.
 
 ---
 
@@ -1578,13 +1580,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#update ApplicationPermissionScope#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_permission_scope#update | ApplicationPermissionScope#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationPermissionScopeTimeoutsOutputReference <a name="ApplicationPermissionScopeTimeoutsOutputReference" id="@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationPermissionScope.ApplicationPermissionScopeTimeoutsOutputReference.Initializer"></a>
 

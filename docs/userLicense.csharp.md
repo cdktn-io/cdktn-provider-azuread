@@ -4,7 +4,9 @@
 
 ### UserLicense <a name="UserLicense" id="@cdktn/provider-azuread.userLicense.UserLicense"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license azuread_user_license}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license | azuread_user_license}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.userLicense.UserLicense.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the UserLicense to import.
 
 The id of the existing UserLicense that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -900,7 +902,7 @@ new UserLicenseConfig {
 | <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseConfig.property.skuId">SkuId</a></code> | <code>string</code> | The unique identifier (GUID) for the SKU (license) to assign to the user. |
 | <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseConfig.property.userObjectId">UserObjectId</a></code> | <code>string</code> | The object ID of the user to which the license should be assigned. |
 | <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseConfig.property.disabledPlans">DisabledPlans</a></code> | <code>string[]</code> | A set of unique identifiers (GUIDs) for the service plans to disable for this license. |
-| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#id UserLicense#id}. |
+| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#id \| UserLicense#id}. |
 | <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts">UserLicenseTimeouts</a></code> | timeouts block. |
 
 ---
@@ -985,7 +987,7 @@ public string SkuId { get; set; }
 
 The unique identifier (GUID) for the SKU (license) to assign to the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#sku_id UserLicense#sku_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#sku_id | UserLicense#sku_id}
 
 ---
 
@@ -999,7 +1001,7 @@ public string UserObjectId { get; set; }
 
 The object ID of the user to which the license should be assigned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#user_object_id UserLicense#user_object_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#user_object_id | UserLicense#user_object_id}
 
 ---
 
@@ -1013,7 +1015,7 @@ public string[] DisabledPlans { get; set; }
 
 A set of unique identifiers (GUIDs) for the service plans to disable for this license.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#disabled_plans UserLicense#disabled_plans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#disabled_plans | UserLicense#disabled_plans}
 
 ---
 
@@ -1025,7 +1027,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#id UserLicense#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#id | UserLicense#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1042,7 +1044,7 @@ public UserLicenseTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#timeouts UserLicense#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#timeouts | UserLicense#timeouts}
 
 ---
 
@@ -1064,9 +1066,9 @@ new UserLicenseTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#create UserLicense#create}. |
-| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#delete UserLicense#delete}. |
-| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#read UserLicense#read}. |
+| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#create \| UserLicense#create}. |
+| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#delete \| UserLicense#delete}. |
+| <code><a href="#@cdktn/provider-azuread.userLicense.UserLicenseTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#read \| UserLicense#read}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#create UserLicense#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#create | UserLicense#create}.
 
 ---
 
@@ -1090,7 +1092,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#delete UserLicense#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#delete | UserLicense#delete}.
 
 ---
 
@@ -1102,13 +1104,15 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#read UserLicense#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/user_license#read | UserLicense#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### UserLicenseTimeoutsOutputReference <a name="UserLicenseTimeoutsOutputReference" id="@cdktn/provider-azuread.userLicense.UserLicenseTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.userLicense.UserLicenseTimeoutsOutputReference.Initializer"></a>
 

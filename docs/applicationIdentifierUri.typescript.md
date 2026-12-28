@@ -4,7 +4,9 @@
 
 ### ApplicationIdentifierUri <a name="ApplicationIdentifierUri" id="@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUri"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri azuread_application_identifier_uri}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri | azuread_application_identifier_uri}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUri.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the ApplicationIdentifierUri t
 
 The id of the existing ApplicationIdentifierUri that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -857,7 +859,7 @@ const applicationIdentifierUriConfig: applicationIdentifierUri.ApplicationIdenti
 | <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriConfig.property.applicationId">applicationId</a></code> | <code>string</code> | The resource ID of the application to which the identifier URI should be added. |
 | <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriConfig.property.identifierUri">identifierUri</a></code> | <code>string</code> | The user-defined URI or URI-like string that uniquely identifies an application within its Azure AD tenant, or within a verified custom domain if the application is multi-tenant. |
-| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#id ApplicationIdentifierUri#id}. |
+| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#id \| ApplicationIdentifierUri#id}. |
 | <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts">ApplicationIdentifierUriTimeouts</a></code> | timeouts block. |
 
 ---
@@ -942,7 +944,7 @@ public readonly applicationId: string;
 
 The resource ID of the application to which the identifier URI should be added.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#application_id ApplicationIdentifierUri#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#application_id | ApplicationIdentifierUri#application_id}
 
 ---
 
@@ -956,7 +958,7 @@ public readonly identifierUri: string;
 
 The user-defined URI or URI-like string that uniquely identifies an application within its Azure AD tenant, or within a verified custom domain if the application is multi-tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#identifier_uri ApplicationIdentifierUri#identifier_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#identifier_uri | ApplicationIdentifierUri#identifier_uri}
 
 ---
 
@@ -968,7 +970,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#id ApplicationIdentifierUri#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#id | ApplicationIdentifierUri#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -985,7 +987,7 @@ public readonly timeouts: ApplicationIdentifierUriTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#timeouts ApplicationIdentifierUri#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#timeouts | ApplicationIdentifierUri#timeouts}
 
 ---
 
@@ -1003,9 +1005,9 @@ const applicationIdentifierUriTimeouts: applicationIdentifierUri.ApplicationIden
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#create ApplicationIdentifierUri#create}. |
-| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#delete ApplicationIdentifierUri#delete}. |
-| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#read ApplicationIdentifierUri#read}. |
+| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#create \| ApplicationIdentifierUri#create}. |
+| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#delete \| ApplicationIdentifierUri#delete}. |
+| <code><a href="#@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#read \| ApplicationIdentifierUri#read}. |
 
 ---
 
@@ -1017,7 +1019,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#create ApplicationIdentifierUri#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#create | ApplicationIdentifierUri#create}.
 
 ---
 
@@ -1029,7 +1031,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#delete ApplicationIdentifierUri#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#delete | ApplicationIdentifierUri#delete}.
 
 ---
 
@@ -1041,13 +1043,15 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#read ApplicationIdentifierUri#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_identifier_uri#read | ApplicationIdentifierUri#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationIdentifierUriTimeoutsOutputReference <a name="ApplicationIdentifierUriTimeoutsOutputReference" id="@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationIdentifierUri.ApplicationIdentifierUriTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### ApplicationOwner <a name="ApplicationOwner" id="@cdktn/provider-azuread.applicationOwner.ApplicationOwner"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner azuread_application_owner}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner | azuread_application_owner}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationOwner.ApplicationOwner.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the ApplicationOwner to import
 
 The id of the existing ApplicationOwner that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -869,7 +871,7 @@ new ApplicationOwnerConfig {
 | <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerConfig.property.applicationId">ApplicationId</a></code> | <code>string</code> | The resource ID of the application to which the owner should be added. |
 | <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerConfig.property.ownerObjectId">OwnerObjectId</a></code> | <code>string</code> | Object ID of the principal that will be granted ownership of the application. |
-| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#id ApplicationOwner#id}. |
+| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#id \| ApplicationOwner#id}. |
 | <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts">ApplicationOwnerTimeouts</a></code> | timeouts block. |
 
 ---
@@ -954,7 +956,7 @@ public string ApplicationId { get; set; }
 
 The resource ID of the application to which the owner should be added.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#application_id ApplicationOwner#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#application_id | ApplicationOwner#application_id}
 
 ---
 
@@ -968,7 +970,7 @@ public string OwnerObjectId { get; set; }
 
 Object ID of the principal that will be granted ownership of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#owner_object_id ApplicationOwner#owner_object_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#owner_object_id | ApplicationOwner#owner_object_id}
 
 ---
 
@@ -980,7 +982,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#id ApplicationOwner#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#id | ApplicationOwner#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -997,7 +999,7 @@ public ApplicationOwnerTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#timeouts ApplicationOwner#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#timeouts | ApplicationOwner#timeouts}
 
 ---
 
@@ -1019,9 +1021,9 @@ new ApplicationOwnerTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#create ApplicationOwner#create}. |
-| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#delete ApplicationOwner#delete}. |
-| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#read ApplicationOwner#read}. |
+| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#create \| ApplicationOwner#create}. |
+| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#delete \| ApplicationOwner#delete}. |
+| <code><a href="#@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#read \| ApplicationOwner#read}. |
 
 ---
 
@@ -1033,7 +1035,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#create ApplicationOwner#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#create | ApplicationOwner#create}.
 
 ---
 
@@ -1045,7 +1047,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#delete ApplicationOwner#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#delete | ApplicationOwner#delete}.
 
 ---
 
@@ -1057,13 +1059,15 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#read ApplicationOwner#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_owner#read | ApplicationOwner#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationOwnerTimeoutsOutputReference <a name="ApplicationOwnerTimeoutsOutputReference" id="@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationOwner.ApplicationOwnerTimeoutsOutputReference.Initializer"></a>
 

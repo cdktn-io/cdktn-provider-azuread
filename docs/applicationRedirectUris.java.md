@@ -4,7 +4,9 @@
 
 ### ApplicationRedirectUris <a name="ApplicationRedirectUris" id="@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris azuread_application_redirect_uris}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris | azuread_application_redirect_uris}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer"></a>
 
@@ -41,7 +43,7 @@ ApplicationRedirectUris.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer.parameter.applicationId">applicationId</a></code> | <code>java.lang.String</code> | The resource ID of the application to which these redirect URIs belong. |
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer.parameter.redirectUris">redirectUris</a></code> | <code>java.util.List<java.lang.String></code> | A set of redirect URIs. |
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer.parameter.type">type</a></code> | <code>java.lang.String</code> | The type of redirect URIs to assign to the application. |
-| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id ApplicationRedirectUris#id}. |
+| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id \| ApplicationRedirectUris#id}. |
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUris.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts">ApplicationRedirectUrisTimeouts</a></code> | timeouts block. |
 
 ---
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The resource ID of the application to which these redirect URIs belong.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#application_id ApplicationRedirectUris#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#application_id | ApplicationRedirectUris#application_id}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A set of redirect URIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#redirect_uris ApplicationRedirectUris#redirect_uris}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#redirect_uris | ApplicationRedirectUris#redirect_uris}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of redirect URIs to assign to the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#type ApplicationRedirectUris#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#type | ApplicationRedirectUris#type}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id ApplicationRedirectUris#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id | ApplicationRedirectUris#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -153,7 +155,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#timeouts ApplicationRedirectUris#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#timeouts | ApplicationRedirectUris#timeouts}
 
 ---
 
@@ -664,7 +666,7 @@ The construct id used in the generated config for the ApplicationRedirectUris to
 
 The id of the existing ApplicationRedirectUris that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1006,7 +1008,7 @@ ApplicationRedirectUrisConfig.builder()
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisConfig.property.applicationId">applicationId</a></code> | <code>java.lang.String</code> | The resource ID of the application to which these redirect URIs belong. |
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisConfig.property.redirectUris">redirectUris</a></code> | <code>java.util.List<java.lang.String></code> | A set of redirect URIs. |
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisConfig.property.type">type</a></code> | <code>java.lang.String</code> | The type of redirect URIs to assign to the application. |
-| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id ApplicationRedirectUris#id}. |
+| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id \| ApplicationRedirectUris#id}. |
 | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts">ApplicationRedirectUrisTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1091,7 +1093,7 @@ public java.lang.String getApplicationId();
 
 The resource ID of the application to which these redirect URIs belong.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#application_id ApplicationRedirectUris#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#application_id | ApplicationRedirectUris#application_id}
 
 ---
 
@@ -1105,7 +1107,7 @@ public java.util.List<java.lang.String> getRedirectUris();
 
 A set of redirect URIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#redirect_uris ApplicationRedirectUris#redirect_uris}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#redirect_uris | ApplicationRedirectUris#redirect_uris}
 
 ---
 
@@ -1119,7 +1121,7 @@ public java.lang.String getType();
 
 The type of redirect URIs to assign to the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#type ApplicationRedirectUris#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#type | ApplicationRedirectUris#type}
 
 ---
 
@@ -1131,7 +1133,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id ApplicationRedirectUris#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#id | ApplicationRedirectUris#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1148,7 +1150,7 @@ public ApplicationRedirectUrisTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#timeouts ApplicationRedirectUris#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#timeouts | ApplicationRedirectUris#timeouts}
 
 ---
 
@@ -1171,10 +1173,10 @@ ApplicationRedirectUrisTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#create ApplicationRedirectUris#create}. |
-| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#delete ApplicationRedirectUris#delete}. |
-| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#read ApplicationRedirectUris#read}. |
-| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#update ApplicationRedirectUris#update}. |
+| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#create \| ApplicationRedirectUris#create}. |
+| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#delete \| ApplicationRedirectUris#delete}. |
+| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#read \| ApplicationRedirectUris#read}. |
+| <code><a href="#@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#update \| ApplicationRedirectUris#update}. |
 
 ---
 
@@ -1186,7 +1188,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#create ApplicationRedirectUris#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#create | ApplicationRedirectUris#create}.
 
 ---
 
@@ -1198,7 +1200,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#delete ApplicationRedirectUris#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#delete | ApplicationRedirectUris#delete}.
 
 ---
 
@@ -1210,7 +1212,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#read ApplicationRedirectUris#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#read | ApplicationRedirectUris#read}.
 
 ---
 
@@ -1222,13 +1224,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#update ApplicationRedirectUris#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azuread/3.10.0/docs/resources/application_redirect_uris#update | ApplicationRedirectUris#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationRedirectUrisTimeoutsOutputReference <a name="ApplicationRedirectUrisTimeoutsOutputReference" id="@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azuread.applicationRedirectUris.ApplicationRedirectUrisTimeoutsOutputReference.Initializer"></a>
 
